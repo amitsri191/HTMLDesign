@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif ;
+}
+html,body{
+    background-image: url("background.png"),linear-gradient(rgb(146, 192, 146),rgb(171, 142, 142),rgb(186, 186, 248));
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100vw;
+    border: 2px solid red;
+    
+}
+.main{
+    height: 100%;
+    width: 100%;
+}
+.nav{
+    display: flex;
+    border: 2px solid yellow;
+    background-color: red;
+}
+.nav h2{
+    color: aliceblue;
+    margin: 1.2rem 6rem;
+    position: absolute;
+     
+}
+.nav .list{
+    display: flex;
+}
+.nav .list ul{
+    position: absolute;
+    display: flex;
+    position: absolute;
+    right: 0;
+    list-style-type: none;
+    margin-right: 7rem;
+}
+.nav .list ul li{
+    margin: 1.2rem 1.5rem;
+    text-decoration: none;
+}
+.nav .list ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 800;
+}
+.nav .list ul li button{
+    background: transparent;
+    color: white;
+    height: 50px;
+    width: 130px;
+    font-weight: bold;
+    padding: 2px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.nav .list ul li button:hover{
+    color: black;
+    background-color: white;
+}
